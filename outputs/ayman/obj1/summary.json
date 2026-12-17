@@ -1,0 +1,150 @@
+{
+ "A_all": {
+  "detection": {
+   "dow_pct": {
+    "Mon": -4.4,
+    "Tue": -0.2,
+    "Wed": 1.5,
+    "Thu": 0.2,
+    "Fri": 1.1,
+    "Sat": -2.1,
+    "Sun": 3.9
+   },
+   "seasons": 0,
+   "busy": 0,
+   "quiet": 0,
+   "matched": 0
+  },
+  "comparison": [
+   {
+    "model": "LSTM",
+    "MAE": 391.087,
+    "RMSE": 554.626,
+    "WAPE": 12.663,
+    "MASE": 1.231,
+    "bias_pct": 1.843,
+    "seconds": 53.824,
+    "DM_stat_vs_snaive": -4.347,
+    "DM_p_value": 0.0
+   },
+   {
+    "model": "Prophet",
+    "MAE": 461.942,
+    "RMSE": 608.63,
+    "WAPE": 14.957,
+    "MASE": 1.454,
+    "bias_pct": 9.96,
+    "seconds": 6.649,
+    "DM_stat_vs_snaive": -3.684,
+    "DM_p_value": 0.0
+   },
+   {
+    "model": "SARIMAX",
+    "MAE": 463.581,
+    "RMSE": 598.333,
+    "WAPE": 15.01,
+    "MASE": 1.459,
+    "bias_pct": 7.518,
+    "seconds": 15.923,
+    "DM_stat_vs_snaive": -3.976,
+    "DM_p_value": 0.0
+   },
+   {
+    "model": "Seasonal naive",
+    "MAE": 641.074,
+    "RMSE": 846.583,
+    "WAPE": 20.757,
+    "MASE": 2.018,
+    "bias_pct": 8.411,
+    "seconds": 0.015,
+    "DM_stat_vs_snaive": NaN,
+    "DM_p_value": NaN
+   },
+   {
+    "model": "MSTL + ETS",
+    "MAE": 657.667,
+    "RMSE": 835.216,
+    "WAPE": 21.295,
+    "MASE": 2.07,
+    "bias_pct": 13.216,
+    "seconds": 2.688,
+    "DM_stat_vs_snaive": 0.411,
+    "DM_p_value": 0.681
+   }
+  ]
+ },
+ "B_after_expansion": {
+  "detection": {
+   "dow_pct": {
+    "Mon": 1.5,
+    "Tue": -3.5,
+    "Wed": -3.3,
+    "Thu": -2.5,
+    "Fri": -1.4,
+    "Sat": -0.4,
+    "Sun": 9.6
+   },
+   "seasons": 0,
+   "busy": 0,
+   "quiet": 0,
+   "matched": 0
+  },
+  "comparison": [
+   {
+    "model": "SARIMAX",
+    "MAE": 418.541,
+    "RMSE": 560.629,
+    "WAPE": 13.552,
+    "MASE": 0.938,
+    "bias_pct": 5.898,
+    "seconds": 8.706,
+    "DM_stat_vs_snaive": -4.187,
+    "DM_p_value": 0.0
+   },
+   {
+    "model": "Prophet",
+    "MAE": 432.519,
+    "RMSE": 591.239,
+    "WAPE": 14.005,
+    "MASE": 0.969,
+    "bias_pct": 7.229,
+    "seconds": 3.479,
+    "DM_stat_vs_snaive": -5.201,
+    "DM_p_value": 0.0
+   },
+   {
+    "model": "MSTL + ETS",
+    "MAE": 504.994,
+    "RMSE": 666.968,
+    "WAPE": 16.351,
+    "MASE": 1.132,
+    "bias_pct": 4.793,
+    "seconds": 0.562,
+    "DM_stat_vs_snaive": -3.087,
+    "DM_p_value": 0.002
+   },
+   {
+    "model": "LSTM",
+    "MAE": 593.573,
+    "RMSE": 753.337,
+    "WAPE": 19.219,
+    "MASE": 1.33,
+    "bias_pct": 6.422,
+    "seconds": 27.356,
+    "DM_stat_vs_snaive": -0.553,
+    "DM_p_value": 0.581
+   },
+   {
+    "model": "Seasonal naive",
+    "MAE": 641.074,
+    "RMSE": 846.583,
+    "WAPE": 20.757,
+    "MASE": 1.437,
+    "bias_pct": 8.411,
+    "seconds": 0.009,
+    "DM_stat_vs_snaive": NaN,
+    "DM_p_value": NaN
+   }
+  ]
+ }
+}

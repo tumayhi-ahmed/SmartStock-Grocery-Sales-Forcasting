@@ -1,0 +1,8 @@
+# Packages for the SmartStock dashboard (Streamlit Community Cloud, Python 3.11)
+streamlit==1.65.0
+pandas==2.3.3
+numpy==2.2.6
+altair==6.2.2
+# PyTorch CPU build (small; the dashboard only runs the LSTM, no GPU needed)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu
